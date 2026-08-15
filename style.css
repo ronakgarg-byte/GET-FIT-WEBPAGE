@@ -3,3 +3,84 @@
     margin: 0;
     box-sizing: border-box;
 }
+.heading{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100vw;
+    height: 100px;
+    background-color: #3b1919;
+    color: azure;
+
+}
+.about{
+    height: 130px;
+    width: 100vw;
+    background-color: #fff4f4;
+    color: #3b1919;
+    padding: 30px;
+}
+table{padding-top: 15px;
+    width: 100%;
+
+    text-align: center;
+}
+th.td{
+      /* padding: 12px 15px; */
+      /* text-align: left; */
+      /* height: ; */
+      border: 1px solid black
+}
+
+th {
+  background-color: #3b1919;
+  color: white;
+  font-weight: 600;
+}
+i{
+    height:100px;
+    width: 100px;
+}
+.fa-solid fa-bicycle{
+    font-size:50px;
+}
+.equipment{
+    display: flex;
+
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    
+    gap:15px;
+}
+.dumbell, .band,.ball{
+    background-color:#f3f3f3;
+    padding: 10px;
+}
+.image{
+    width: 50px;
+    height: 50%;
+}
+.tips{
+margin-top: 50px;
+    padding: 50px;
+    background-color:#fff4f4 ;
+}
+.bottom{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #333333;
+    color: white;
+}
+
+.equipment img {
+  width: 250px;       /* Controls the size cleanly */
+  max-width: 100%;    /* Prevents overflow on small screens */
+  height: auto;       /* Keeps proper proportions */
+  border-radius: 8px; /* Optional: smooth corners */
+  margin: 10px auto;  /* Centers the image within the card */
+  display: block;
+}
